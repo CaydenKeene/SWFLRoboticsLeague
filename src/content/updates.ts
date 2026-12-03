@@ -64,6 +64,78 @@ export function updatePath(update: Update) {
 /** Rendered in array order, newest first — a new league email goes at the top. */
 export const updates: Update[] = [
   {
+    id: "league-email-10",
+    emailNumber: 10,
+    date: "November 29, 2026",
+    title: "Meet 2 Is Saturday, December 5th",
+    tag: "Updated Dec 3",
+    summary:
+      "Hope your Thanksgiving holiday went well! Meet 2 is this Saturday, December 5th, at Skye Ranch School in Sarasota, and all systems are go: a mix-up with the event reservation was sorted out on November 30th. We still need a team to bring its field for the practice field, and there will be food trucks at the event for lunch. This email also covers registering on Region Manager, team arrival and supervision, field and event setup, practice field access, volunteer registration, and pit safety.",
+    flyerUrl: "/docs/meet-2-flyer.pdf",
+    flyerLabel: "Meet 2 Flyer",
+    attachments: [{ href: "/docs/inspection-checklist.pdf", label: "Robot Inspection Checklist" }],
+    sections: [
+      {
+        heading: "Practice Field Needed",
+        body: "Added December 3rd: we need a team to bring its field and game elements to be used as the practice field for Meet 2. Team Vision has game elements but not a serviceable perimeter and mats. If your team can help, please let us know as soon as you can at swflrobotics@gmail.com.",
+      },
+      {
+        heading: "Meet Location and Schedule",
+        body: "Meet 2 is this coming Saturday, December 5th, at Skye Ranch School, 9501 Lorraine Rd, Sarasota, FL 34241. The event flyer has the schedule for the day, which is the same as Meet 1. Please be prompt — the sooner we can get all the teams inspected, the quicker match play can begin.",
+        link: { text: "The event flyer", href: "/docs/meet-2-flyer.pdf" },
+        table: {
+          columns: ["Time", "Activity"],
+          rows: [
+            ["6:45 AM", "Venue Access, Load In Begins"],
+            ["7:00 AM", "Volunteer Check In"],
+            ["7:45 – 8:15 AM", "Team Arrival"],
+            ["8:30 AM", "Robot Inspections Begin"],
+            ["9:00 AM", "Scorer / Referee Meeting"],
+            ["9:20 AM", "Practice Matches (optional, after inspection)"],
+            ["9:30 AM", "Check-In and Inspection Deadline"],
+            ["10:15 AM", "Drivers' Meeting"],
+            ["10:30 AM", "Opening Ceremony"],
+            ["10:45 AM", "Qualification Matches Begin"],
+            ["12:00 – 1:00 PM", "Lunch Break"],
+            ["About 4:00 PM", "Last Qualification Match"],
+            ["4:15 PM", "Teardown and Load Out"],
+            ["5:15 PM", "Event Ends"],
+          ],
+        },
+      },
+      {
+        heading: "Team Registration on Region Manager",
+        body: "To attend a league meet, you need to register through FTC Region Manager. Event registration is open for all events now. For new teams, the mentor simply sets up an account using the same email you use for your FIRST account, and your affiliated team should show there. Your team must be registered for the meet by December 3rd in order for your team to be available to the scoring system on Saturday. Even if you registered for Meet 1, you still need to register for each of the other events. As of November 30th, only 13 of our 25 teams were registered. If your team is not quite ready, it is not mandatory for you to compete, and we would still like to see you at the event. You can even bring your robot and get help from other teams on your build.",
+        link: { text: "FTC Region Manager", href: "https://ftcregion.com/" },
+      },
+      {
+        heading: "Team Arrival, Supervision, and Printed Roster",
+        body: "A team adult must check in each team per Section 3.1 of the Competition Manual. You must also bring a printed roster from your team dashboard. Please remember that all team members must have a checkmark next to their name on the roster — this confirms each team member's parent has signed the proper forms with FIRST. Also per Section 3.21 of the Competition Manual, a team adult (and preferably two) must be present with the team the entire day. Important: if you have had a team member dropped off in the morning, please do not leave the event until all of your team members have been picked up by their parents.",
+      },
+      {
+        heading: "Field and Event Setup",
+        body: "Teams, please provide folks to help set up the competition fields. We did very, very well at Meet 1, so let's keep it going. I really enjoy seeing everyone pitching in.",
+      },
+      {
+        heading: "Practice Field Access",
+        body: "Please arrive ready to compete. Getting all the teams through inspection as early as possible is critical to starting matches. To help you, here is the inspection checklist from FIRST — the same checklist the inspectors use. Practice field access is only allowed after your team has passed inspection. Some of the common items I noticed at the scrimmage were missing alliance markers, on/off switches, loose wiring, and size constraints.",
+        link: { text: "the inspection checklist from FIRST", href: "/docs/inspection-checklist.pdf" },
+      },
+      {
+        heading: "Volunteer Registration",
+        body: "We had an awesome set of volunteers for Meet 1 — over 20 adults helped make the event happen. Thanks so much to everyone who helped out! Adults, please let us know you wish to volunteer by signing up through your FIRST Dashboard. On the left, use the \"Switch Persona\" option and you should see an option to volunteer there. We are always looking for additional volunteers in all positions for all of the meets.",
+      },
+      {
+        heading: "Lunch and Food Trucks",
+        body: "Teams are responsible for their own lunches. We have an hour programmed for the lunch break, and teams do need to be on time at the end of lunch to keep the day on schedule. Skye Ranch School is a bit out of the way, about 4 miles east of I-75, so please plan ahead. Kona Ice and Taco Fusion Express food trucks will be outside the event as lunch options. The taco truck may not have the capacity to serve everyone at once, so parents may want to arrange with them early to get ahead of the lunch rush.",
+      },
+      {
+        heading: "Pit Safety",
+        body: "Quick reminder to bring safety glasses, with side shields, for everyone in the pit areas and at the competition fields. And only closed-toe shoes, please.",
+      },
+    ],
+  },
+  {
     id: "league-email-9",
     emailNumber: 9,
     date: "November 8, 2026",

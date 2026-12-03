@@ -60,6 +60,7 @@ export const schedule: ScheduleEvent[] = [
     address: "701 Carmalita St, Punta Gorda, FL 33950",
     flyerUrl: "/docs/meet-1-flyer.pdf",
     flyerLabel: "Meet 1 Flyer",
+    albumId: "2026-11-14-meet-1",
   },
   {
     date: "Dec 5",
